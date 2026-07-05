@@ -4,8 +4,8 @@
 
 ### Requirements
 
-* Client APK: https://github.com/Greedycell/AstralRoyale/releases/Clients/
-* [[APK Easy Tool](https://github.com/mkcs121/APK-Easy-Tool/releases/download/v1.60/APK.Easy.Tool.v1.60.Portable.zip)](https://github.com/mkcs121/APK-Easy-Tool/releases/download/v1.60/APK.Easy.Tool.v1.60.Portable.zip)
+* [APK](https://github.com/Greedycell/AstralRoyale/releases/Clients/)
+* [APK Easy Tool](https://github.com/mkcs121/APK-Easy-Tool/releases/download/v1.60/APK.Easy.Tool.v1.60.Portable.zip)
 
 ### Instructions
 
@@ -30,10 +30,9 @@
 
 ### Requirements
 
-* Client IPA: https://github.com/Greedycell/AstralRoyale/releases/Clients/
-* [[HxD Hex Editor](https://mh-nexus.de/en/downloads.php?product=HxD20)](https://mh-nexus.de/en/downloads.php?product=HxD20)
-* Patched [[client_globals.csv](https://github.com/Greedycell/AstralRoyale/releases/download/client_globals.csv/client_globals.csv)](https://github.com/Greedycell/AstralRoyale/releases/download/client_globals.csv/client_globals.csv)
-* [[Sideloadly](https://sideloadly.io/)](https://sideloadly.io/) (for non-jailbroken devices)
+* [IPA](https://github.com/Greedycell/AstralRoyale/releases/Clients/)
+* [HxD Hex Editor](https://mh-nexus.de/en/downloads.php?product=HxD20)
+* [Sideloadly](https://sideloadly.io/) (for non-jailbroken devices)
 
 ### Instructions
 
