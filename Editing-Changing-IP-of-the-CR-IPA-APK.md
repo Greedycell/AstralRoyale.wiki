@@ -20,7 +20,7 @@
    ```
 6. Change the value of `host` to your server's IP address or domain.
 7. Save the file.
-8. Set "PEPPER_ENALBED" to "FALSE" in `client_globals.csv`. (If your not using the AstralRoyale IPA)
+8. Set "PEPPER_ENALBED" to "FALSE" in `client_globals.csv`. (If your not using the AstralRoyale APK)
 9. Recompile the APK using APK Easy Tool.
 10. Install the newly compiled APK on your Android device.
 
