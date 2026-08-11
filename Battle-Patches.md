@@ -15,7 +15,7 @@ You need to download [HxD](https://mh-nexus.de/en/downloads.php?product=HxD20) t
     Open the "Clash Royale" file from "Clash Royale.app" in the "Payload" folder in any hex editor. (I used HxD)
         At the offset "0x3A7E28" we patch the first "80" -> "81"
         at "0x39CF4C": "01" -> "00"
-        at "0x39CEBC": "00" -> "20"
+        at "0x39F82C": "00" -> "20"
     You are done! Good luck in the battles!
 
 ---
